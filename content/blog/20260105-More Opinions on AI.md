@@ -43,7 +43,7 @@ to defeat. Leaning on the machine _is always_ a temptation.
 
 _However_, I find myself coming back to lean on AI in my second attempt at learning.
 The big difference is that I've fundamentally shifted my mentality when approaching
-who to integrate AI into my learnings. Instead of approaching things from a "AI
+how to integrate AI into my learnings. Instead of approaching things from a "AI
 do Japanese for me" way, I've shifted it into being a strict, albeit helpful, teaching
 assistant. As always, it is no replacement for proper study materials, or instructors
 _but_ they aren't always available at all times and AI can easily fill in that gap.
@@ -65,7 +65,7 @@ contributes to yourself.
 
 My second place is how I tend to get lost in my own ideas and have difficulty starting.
 I recently did an experiment with de-rusting in Java (it's just really popular where I live)
-and one of the things that I was trying to figure out what just "Where do I start?".
+and one of the things that I was trying to figure out was just "Where do I start?".
 
 Asking AI "I wanna study java by making a webserver, where should I start" gave me a great
 starting point where various search results just led me to more questions.
@@ -90,7 +90,7 @@ in the "age of AI".
 One of the things that I feel like I need to preface a lot of this with is that,
 fundamentally, my personal development and understanding is _on me_. I need to be
 at the core of any tools. It doesn't matter if it is Neovim, my cell phone,
-obsidian (my note taking app), git, or whatever. The tools are methods of augmenting
+Obsidian (my note taking app), git, or whatever. The tools are methods of augmenting
 myself and AI is no different.
 
 While some might be fine with allowing the AI to write the code for them, the
@@ -101,7 +101,7 @@ I am at the center of the AI workflows, and I cannot reasonably provide it to I 
 
 ## Usual Concerns
 
-It still stinks that AI is kinda just, really bad for the planet in a era where
+It still stinks that AI is kinda just, really bad for the planet in an era where
 sustainability should be a much more important topic. It's a shame that the great
 AI datacenter race is taking priority over attempting to determine how to better
 build sustainable infrastructure.

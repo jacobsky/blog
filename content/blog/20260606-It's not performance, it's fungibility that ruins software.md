@@ -64,7 +64,7 @@ SELECT f.id, f.bar_id FROM Foo f;
 SELECT b.id FROM Bar b WHERE b.foo_id = ?;  -- repeated for every @OneToOne relationship
 ```
 
-In the code base that I'm onboarding into, one of core objects had _five_ such relations, which means that every query to our Entity _emitted 6 queries_ when a single join + coerce would have sufficed.
+In the code base that I'm onboarding into, one of the core objects had _five_ such relations, which means that every query to our Entity _emitted 6 queries_ when a single join + coerce would have sufficed.
 
 Furthermore, something simple like:
 
@@ -77,19 +77,19 @@ JOIN D d ON a.d_id = d.id
 ORDER BY b.id;
 ```
 
-Has to go through their awkward SQL, but not `Specification`, `CriteriaBuilder` and `SpecificationQuery` (I might be misremembering the exact class) with such excessively wordy and untestable java code that it makes me wonder _what's the freaking point_? At this point, learning postgres's dialect of SQL is not only more easy and portable, _but easier_ than learning Spring's madness of classes!!!
+Has to go through their awkward SQL, but not `Specification`, `CriteriaBuilder` and `SpecificationQuery` (I might be misremembering the exact class) with such excessively wordy and untestable java code that it makes me wonder _what's the freaking point_? At this point, learning postgres's dialect of SQL is not only easier and portable, _but easier_ than learning Spring's madness of classes!!!
 
 ## The Real Problem: Fungibility
 
 Needless to say, I keep asking myself _why_? Why are there so many foot guns in this ecosystem? Why are there so many hyper specific edge cases? Why is it that:
 
 - Hibernate makes it so easy to write two way `@OneToOne` bindings so lazy loading causes additional invisible selects (even though you were thinking you were safe by selecting lazy)?
-- That navigating even the simplest codebase is not only requires, but is _encouraged_ to create a dozen abstraction layers so you wear out your "Go to definition" motion (or hotkey if you aren't a vim motions user)
+- That navigating even the simplest codebase not only requires, but is _encouraged_ to create a dozen abstraction layers so you wear out your "Go to definition" motion (or hotkey if you aren't a vim motions user)
 - Stuck perpetually reading through awful barely documented Spring code that basically always sends you to the depth of stack overflow in search of writings from other lost and weary souls searching for the isolated hermits that can elucidate us of the mysteries of the code
 
 To be honest, I actually have more of an idea now. And it kind of comes back to the title. Some odd years ago, there was a bit of a debate going around about Bob Martin's "Clean Code" philosophy. Many things like how much of it is built around the ideas of dynamic dispatch, short functions, creating recipes that work towards the tag line of "In order to go fast, you have to go well". And this spawned a bit of a debate about how many of the recipes prescribed (basically reading as if Bob were spring's founder or something) were _absolutely atrocious_ for performance.
 
-Now, the criticisms are absolutely _one hundred percent valid_, but I don't actually think it is the real reason this methodology is a problem. Clean code was _never concerned with performance to begin with_ so it makes _perfect sense_ that they would incentivize building software with call stacks that read as an recursive bean-proxy salad.
+Now, the criticisms are absolutely _one hundred percent valid_, but I don't actually think it is the real reason this methodology is a problem. Clean code was _never concerned with performance to begin with_ so it makes _perfect sense_ that they would incentivize building software with call stacks that read as a recursive bean-proxy salad.
 
 > Performance was never the point.
 > Deep knowledge was never the point.
@@ -107,8 +107,8 @@ It's really just the precursor to vibe coding. No one wants to know how it works
 
 ## The Pragmatic View
 
-Ultimately, this is a rather pragmatic way to manage projects. There's a certain beauty to knowing that the quality of the code is kind of immaterial because it's someone else's problem in the future. From a management perspective there's a beauty in being able to hire anyone that takes an 8 weeks spring course to wire up your code a bit. And when you don't have to ask that people have any technical knowhow and just need to be a X frameworker it decreases hiring risks.
+Ultimately, this is a rather pragmatic way to manage projects. There's a certain beauty to knowing that the quality of the code is kind of immaterial because it's someone else's problem in the future. From a management perspective there's a beauty in being able to hire anyone that takes an 8-week spring course to wire up your code a bit. And when you don't have to ask that people have any technical knowhow and just need to be a X frameworker it decreases hiring risks.
 
 Like, for every time I think "Oh, why did you implement a stale job cleaner by hand? You can just create a pg-cron?" I realize the reason is mostly "If we used that, we'd have to expect that they understand postgres" instead of allowing them to just read the spring code.
 
-And that's really what it all comes down to. A pragmatic choice to optimize staffing and titanic projects instead of pushing deep technical competence and proper technical competence. For big long running projects, in many cases, team changes and head counts are just _going to happen_ and being able to easily and trivially replace engineers is a rather huge HR win. It does come at a price though, and -- in my opinion -- explains why so many companies went crazy with AI and vibe coding. The selling point of AI agents is that they are a Yes Man in programmer form. It's all about risk assessment and pragmatic approaches to staffing, _rather_ than effective means to develop the best software. While I personally find it frustrating, And I guess that's fine.
+And that's really what it all comes down to. A pragmatic choice to optimize staffing and titanic projects instead of pushing deep technical competence and proper technical competence. For big long running projects, in many cases, team changes and head counts are just _going to happen_ and being able to easily and trivially replace engineers is a rather huge HR win. It does come at a price though, and -- in my opinion -- explains why so many companies went crazy with AI and vibe coding. The selling point of AI agents is that they are a Yes Man in programmer form. It's all about risk assessment and pragmatic approaches to staffing, _rather_ than effective means to develop the best software. While I personally find it frustrating. And I guess that's fine.

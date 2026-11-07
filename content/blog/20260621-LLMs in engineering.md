@@ -15,7 +15,7 @@ The reality is that there's a lot of nuance in using LLMs for software engineeri
 - **Fact 3**: The quality of that code can vary heavily
 - **Fact 4**: As a result of fact 1, LLMs do not have any intelligence or understanding of the code they produce. They do not reason, they just write code continuously until their loop arbitrarily stops
 
-What's important is that -- contrary to some more stubborn beliefs -- lack of proper reasoning capabilities does not mean that LLMs are inherently useless. Instead it means that they are simply another tool in a software developers arsenal to build complex systems and software. The problem arises that they are a tool that needs to be used with a lot more caution than prior tools. Note Fact 2 and Fact 3 are the main challenges that you face when introducing it into a system. As has been identified before, the biggest problem is the quantity of code that can be written by tools massively dwarfs the amount that can be easily audited.
+What's important is that -- contrary to some more stubborn beliefs -- lack of proper reasoning capabilities does not mean that LLMs are inherently useless. Instead it means that they are simply another tool in a software developer's arsenal to build complex systems and software. The problem arises that they are a tool that needs to be used with a lot more caution than prior tools. Note Fact 2 and Fact 3 are the main challenges that you face when introducing it into a system. As has been identified before, the biggest problem is the quantity of code that can be written by tools massively dwarfs the amount that can be easily audited.
 
 I think it would be helpful to get everyone on the same page, so let's outline the various levels of AI use and discuss whether they have a place in modern Software Engineering workflows.
 
@@ -29,7 +29,7 @@ The primary disadvantage is that humans simply cannot write code as fast as LLMs
 
 ## Level 1 - AI Auto Complete
 
-(e.g. Github Copilot Tab autocomplete)
+(e.g. GitHub Copilot Tab autocomplete)
 
 With this scenario, it's still the same old No AI workflows. Engineers are still working out of their editors/IDEs where the only significant difference is that you have a handy hotkey that completes your work. Often this can come from a command that will accept or cycle an autocomplete.
 
@@ -39,13 +39,13 @@ Effectively, this means that you have a workflow that is basically identical to 
 
 ## Level 2 - In Editor Agent/Chat
 
-This is the first time that we break into more "modern" AI workflows. And naturally, this is where the LLM runs more autonomously than prior. Engineer still stay firmly embedded in the code typically writing things by hand. Tasks will involve still writing a lot of pseudo code, function definitions, and much of the core operational logic and domain models, but AI may be used to accelerate certain areas of development. Strategic implementation can help to fix pain points with documentation, code reviews, writing boilerplate, spot checking bugs, interpreting logs, etc.
+This is the first time that we break into more "modern" AI workflows. And naturally, this is where the LLM runs more autonomously than prior. Engineers still stay firmly embedded in the code typically writing things by hand. Tasks will involve still writing a lot of pseudo code, function definitions, and much of the core operational logic and domain models, but AI may be used to accelerate certain areas of development. Strategic implementation can help to fix pain points with documentation, code reviews, writing boilerplate, spot checking bugs, interpreting logs, etc.
 
-Risks of deskilling here, can vary in severity depending on the amount of agentic work executed. However, for the most part any deskilling is the same as the deskilling that has occurred with the advent of LSPs. Processes (when implemented well) simplify development without incurring cognitive debt and strictly allow you to be more productive.
+Risks of deskilling here can vary in severity depending on the amount of agentic work executed. However, for the most part any deskilling is the same as the deskilling that has occurred with the advent of LSPs. Processes (when implemented well) simplify development without incurring cognitive debt and strictly allow you to be more productive.
 
 ## Level 3 - External Agent Prompting
 
-Level 3 is where teams will either find a natural stopping point, or reach point of no return into what actually can constitute "vibe coding", where teams can find that they get lazy and just try to let Clanker of Choice:tm: do everything. This is where it's possible to get into pure vibe coded slop territory. pure vibe coding territory. The key deciding factor is mostly the "what" you are choosing for external automation.
+Level 3 is where teams will either find a natural stopping point, or reach a point of no return into what actually can constitute "vibe coding", where teams can find that they get lazy and just try to let Clanker of Choice:tm: do everything. This is where it's possible to get into pure vibe coded slop territory. Pure vibe coding territory. The key deciding factor is mostly the "what" you are choosing for external automation.
 
 For tasks like helping with code reviewing, linting, and other general non-programming tasks. Sometimes it can make sense to offload a task to an agent to triage (especially in the mundane and otherwise boring task) and these kinds of issues can be fine to just leave to the AI. Sometimes they will one shot it, and it saves you time, sometimes they won't, but you'll have a starting place.
 
@@ -67,7 +67,7 @@ It's not that level 5 is some kind of hellscape, it's really just level 4, with 
 
 ## The sweet spot
 
-The thing is, for as critical of AI agents and LLMs that I am, I don't actually think it's reasonable to ban AI for use in programming. Nor do I think that it's a terrible tool. It, like Springboot, is just a tool that can be misused in areas that it shouldn't. There are entire classes of problems that AI just makes so much less tedious. If you can afford the token spend (i.e. using cheap LLMs) they can absolutely be a fantastic way to claw back extra time that you have to spend to do things like "wiring up boring json RPC apis"; triaging and issue; searching for which module did that one thing; or "adding more logging to APIs". As engineers our most important skill is our ability to analyze and think about the important problems. Being able push those tasks to an LLM is a fantastic way to maximize your ability to think about the parts of your application and services that really matter. As such, I think that it's worth engaging with AI somewhere between levels 2 and 3, depending on your level of discipline.
+The thing is, for as critical of AI agents and LLMs that I am, I don't actually think it's reasonable to ban AI for use in programming. Nor do I think that it's a terrible tool. It, like Springboot, is just a tool that can be misused in areas that it shouldn't. There are entire classes of problems that AI just makes so much less tedious. If you can afford the token spend (i.e. using cheap LLMs) they can absolutely be a fantastic way to claw back extra time that you have to spend to do things like "wiring up boring json RPC apis"; triaging an issue; searching for which module did that one thing; or "adding more logging to APIs". As engineers our most important skill is our ability to analyze and think about the important problems. Being able to push those tasks to an LLM is a fantastic way to maximize your ability to think about the parts of your application and services that really matter. As such, I think that it's worth engaging with AI somewhere between levels 2 and 3, depending on your level of discipline.
 
 ## Guidelines for Disciplined Use
 
@@ -75,7 +75,7 @@ The biggest key point of discipline is ensuring that LLM contributions are vette
 
 1. **LLMs are not allowed to use git** - While some kind of hook may be useful for a system like jujutsu (which keeps a rolling log of every change and command in repo), the key point is that committing is a human responsibility. Giving this over to the LLM means a high likelihood of just leaving it to the LLM instead of taking responsibility for your tooling.
 
-2. **Use the cheaper models** - The reality is that while more powerful models like Claude Opus or Open AI Codex are definitely better at performing the long running tasks, the limits are out of plain sight. Rather than getting obvious bugs, you get subtle bugs. When you have a cheap model that completes your task by stubbing a function and writing "TODO: Finish this function", that is a massive call out to the limitation that you are working with.
+2. **Use the cheaper models** - The reality is that while more powerful models like Claude Opus or OpenAI Codex are definitely better at performing the long running tasks, the limits are out of plain sight. Rather than getting obvious bugs, you get subtle bugs. When you have a cheap model that completes your task by stubbing a function and writing "TODO: Finish this function", that is a massive call out to the limitation that you are working with.
 
 3. **Stay in the code** - Even if you don't write it, you need to read everything always.
 

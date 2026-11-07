@@ -25,7 +25,7 @@ So what did I get by introducing jj?
 - An undo and redo button
 - Conflicts that I can deal with later.
 - A code first workflow with a tool that I only have to think about in the context of saving my work.
-- A tool that make check pointing and committing easy.
+- A tool that makes check pointing and committing easy.
 - The end of branch management
 - The end of worktree management
 - The end of rebase hell

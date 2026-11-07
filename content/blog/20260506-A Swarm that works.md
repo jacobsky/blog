@@ -14,7 +14,7 @@ Anyways, onto the experiment.
 
 ## The issue
 
-Docker stack deployments were getting a bit finicky, especially as I wanted to update things. I always had to launch a build via CI and then -- as my swarm config was mostly manually -- I would have to login, adjust my `docker-stack` files and then do another push. This led to me having a few articles queued up that never see the light of day as I just was too lazy to deploy things.
+Docker stack deployments were getting a bit finicky, especially as I wanted to update things. I always had to launch a build via CI and then -- as my swarm config was mostly manually -- I would have to log in, adjust my `docker-stack` files and then do another push. This led to me having a few articles queued up that never see the light of day as I just was too lazy to deploy things.
 
 As I was also looking to learn kubernetes, it was a good chance to kill two birds with one stone.
 
@@ -46,6 +46,6 @@ Even as my third choice, it's a very very cozy option. It provides just about al
 
 ## The Killer Feature
 
-If I had to identify any one killer feature it's actually the webhooks. It makes it trivial to kick off a github CI and then have dokploy pull the new image in response to a webhook. That combined with it's application templates and the ability to trivially run any docker compose file makes brings back a lot of the fun in deploying my applications.
+If I had to identify any one killer feature it's actually the webhooks. It makes it trivial to kick off a github CI and then have dokploy pull the new image in response to a webhook. That combined with its application templates and the ability to trivially run any docker compose file brings back a lot of the fun in deploying my applications.
 
 The only downside is the lack of proper gitops, but they have a tracking issue, so I'm optimistic that we might see some kind of gitops workflow in the not too distant future.

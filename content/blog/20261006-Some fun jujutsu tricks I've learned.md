@@ -4,7 +4,7 @@ date = 2026-10-06
 tags = ["vcs", "jj", "workflows", "development"]
 +++
 
-Jujutsu has really been probably the most transformative tool for me in the past year. It's probably on the same level of growth as when I finally fought through the barriers and learned vim motion. With that, I keep finding new thing that make my jujutsu experience even better.
+Jujutsu has really been probably the most transformative tool for me in the past year. It's probably on the same level of growth as when I finally fought through the barriers and learned vim motion. With that, I keep finding new things that make my jujutsu experience even better.
 
 ## Cool thing #1 Aliases
 
@@ -45,10 +45,10 @@ With the above, any attempts to `jj git push` with scratch or a wip description 
 
 For my job, I have to run my code changes and test them in both a docker environment as well as a more traditional windows deployment environment. Before testing in windows was rather tedious having to push a remote branch and copy paste between the two, but it's actually rather trivial to just point jujutsu at a local directory path as origin.
 
-Using the revset alias, it's made even easier as you can define a pattern like `bookmark(glob:'win-*')` which I can use in tandem with jj's git export feature to help pull only the branches that I want to test in windows over and trivially get to testing
+Using the revset alias, it's made even easier as you can define a pattern like `bookmark(glob:'win-*')` which I can use in tandem with jj's git export feature to help pull only the branches that I want to test in windows over and trivially get to testing.
 
 ## Cool thing #4 Easy Stacked PRs
 
-A number of git providers/extensions (including github) have started allowing Pull Request Stacks where you can associate multiple pull requests with a single commit. In git this tends to require multiple branches, but you can get this for free by just continuing to develop on your main PR and just adding new bookmarks and the stacked PRs will naturally emerge. Making a change to an earlier PR is automatically reflected when you next push, so there's no need for any tedious rebasing (it just happens as you add new commits and stack things on top of each other)
+A number of git providers/extensions (including github) have started allowing Pull Request Stacks where you can associate multiple pull requests with a single commit. In git this tends to require multiple branches, but you can get this for free by just continuing to develop on your main PR and just adding new bookmarks and the stacked PRs will naturally emerge. Making a change to an earlier PR is automatically reflected when you next push, so there's no need for any tedious rebasing (it just happens as you add new commits and stack things on top of each other).
 
 Honestly, I've been amazed because I don't really need to reach for anything other than jj for 99% of my day to day version control operations. It's just that good!

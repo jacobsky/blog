@@ -46,7 +46,7 @@ func (h *Handler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 
 This typically works, but does require a bit more reworking when adding the
 reactivity to your application. While useful and a good starting point there
-a few better tricks we can use to handle this.
+are a few better tricks we can use to handle this.
 
 ## Trick #2 - Content Negotiation
 

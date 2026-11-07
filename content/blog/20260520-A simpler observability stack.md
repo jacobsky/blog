@@ -8,7 +8,7 @@ After spending the last 6ish months with Grafana, I'm finally parting ways. It's
 
 ## The good times
 
-Grafana was really the first time that I saw myself actually using non-first party observability tools. Prior it had all been things like Azure monitor and Kusto Query Language based observability (which always kinda _sucked_, tbh) so getting to experience the joy of self hosting an observability stack that kicks the pants off microslop was a lot of fun.
+Grafana was really the first time that I saw myself actually using non-first party observability tools. Prior to that, it had all been things like Azure monitor and Kusto Query Language based observability (which always kinda _sucked_, tbh) so getting to experience the joy of self hosting an observability stack that kicks the pants off microslop was a lot of fun.
 
 A short list of things that I loved:
 
@@ -33,7 +33,7 @@ The one part of the Grafana stack that I kept was **Prometheus**. There's honest
 
 ## Uptime Kuma
 
-Though, when writing this I almost forgot that the last thing is **Uptime Kuma**. This is another tool that works similarly to Grafana's own baked in alerts, _it's just so much easier to set up_. One of the problems that I faced with grafana was getting a simple alert message to be posted in discord. I have a small number of users and just wanted to be able to have it post via webhook when the site is experiencing notable problems. With Grafana, it basically gives an incident dump (again, exactly what I want with my team, but _not_ great for personal projects where I am a team of one).
+Though, when writing this I almost forgot that the last thing is **Uptime Kuma**. This is another tool that works similarly to Grafana's own baked in alerts, _it's just so much easier to set up_. One of the problems that I faced with Grafana was getting a simple alert message to be posted in discord. I have a small number of users and just wanted to be able to have it post via webhook when the site is experiencing notable problems. With Grafana, it basically gives an incident dump (again, exactly what I want with my team, but _not_ great for personal projects where I am a team of one).
 
 ## Conclusion
 

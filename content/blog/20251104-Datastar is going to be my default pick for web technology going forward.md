@@ -9,7 +9,7 @@ realize that this is the tool/approach I wish I had learned when I was learning
 web fundamentals more than a decade ago. Part of it is that datastar enables a
 primarily systems and backend developer (like myself) to have the fancy full
 featured webapps of the web without having to go through a million hoops of
-the Javascript framework ecosystem (it's basically react all over now).
+the JavaScript framework ecosystem (it's basically react all over now).
 
 ## The Simplification
 
@@ -30,7 +30,7 @@ reactive state:
 
 The reality is that the framework is _made_ for easily and quickly patching
 the DOM in a smart fashion. You can send as much or as little HTML in the
-response and you need and it will work. If you send the full page, so long
+response as you need and it will work. If you send the full page, so long
 as the element IDs are consistent (trivial with well composed templates) it
 can diff. If you send the fragments to the right IDs, it will also replace
 them correctly.

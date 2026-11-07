@@ -24,9 +24,9 @@ Like, any sensible engineer will look at the need for message passing and go "Oh
 
 Okay, so there are absolutely scenarios where that makes sense. Usually it has to do with some kind of JsonRPC-esque system where it's just not practical to provide the raw binary data types in a distributable format. BUT IT SHOULDN'T BE THE FIRST THING YOU REACH FOR.
 
-This kind of experience isn't like rare. It's really dang common to have LLMs go off the rails creating new copies structs, datatypes and functions that already exists. While this is _technically valid_ and may even "work", it comes at a price of significantly higher maintenance burdens down the line. Where a fix you _thought_ would propagate through other fixes turns out to not at all.
+This kind of experience isn't like rare. It's really dang common to have LLMs go off the rails creating new copies of structs, datatypes and functions that already exist. While this is _technically valid_ and may even "work", it comes at a price of significantly higher maintenance burdens down the line. Where a fix you _thought_ would propagate through other fixes turns out to not at all.
 
-And the thing is, it doesn't matter how good your prompt is or how many AI reviews you have, they still sneak through (case and point, the scenario I cited was something that has happened to me personally in the last week at work). This is not the exception, this is the rule of how these clankers are trained.
+And the thing is, it doesn't matter how good your prompt is or how many AI reviews you have, they still sneak through (case in point, the scenario I cited was something that has happened to me personally in the last week at work). This is not the exception, this is the rule of how these clankers are trained.
 
 ## When They Work
 
@@ -64,7 +64,7 @@ What needs to be done is the key in successfully navigating a problem. With and 
 
 ### Step 2: Foundation
 
-This creates and refines the basic data structures that will be used. The critical piece (also inherited as an idea from the primeagen) is that your data structures should only change during this Step. I tend to agree as the rationale is.. If you find out your plan was flawed, your algorithms and code often require big changes anyways, so you often might as well just trash it and start from here if you need to edit your data structures. The most important part is to really get the foundation for the rest of your iteration ironed out. Writing the glue code isn't as time-consuming if you really get your data structures right.
+This creates and refines the basic data structures that will be used. The critical piece (also inherited as an idea from the primeagen) is that your data structures should only change during this Step. I tend to agree as the rationale is... If you find out your plan was flawed, your algorithms and code often require big changes anyways, so you often might as well just trash it and start from here if you need to edit your data structures. The most important part is to really get the foundation for the rest of your iteration ironed out. Writing the glue code isn't as time-consuming if you really get your data structures right.
 
 ### Step 3: Scaffolding
 
@@ -78,4 +78,4 @@ Actually let the LLM atomically implement each TODO which should serve as a step
 
 Realistically there's no need for a formal step 5, you should be reviewing at every step, but it doesn't hurt to have a formal review once everything is complete to help drive the next iteration.
 
-Yes, these four steps are intended to be a single iteration loop for a project. This isn't a magic one shot option, but rather an engineering workflow for completing tasks. It aims to keep you _near_ the drivers seat while leveraging LLM Agents to do the heavy lifting on the code. As people have said "Coding is the easy part", but the hard part is getting to the point where you know what code to write. LLMs can drastically speed this up, but that speed can come at a cost of understanding if you aren't careful. The liability is born from treating the LLM as a compiler which isn't an accurate comparison of technologies. While workflows like that have their place in disposable projects with minimal needs, but for everything else this process has been fantastic.
+Yes, these four steps are intended to be a single iteration loop for a project. This isn't a magic one shot option, but rather an engineering workflow for completing tasks. It aims to keep you _near_ the driver's seat while leveraging LLM Agents to do the heavy lifting on the code. As people have said "Coding is the easy part", but the hard part is getting to the point where you know what code to write. LLMs can drastically speed this up, but that speed can come at a cost of understanding if you aren't careful. The liability is borne from treating the LLM as a compiler which isn't an accurate comparison of technologies. While workflows like that have their place in disposable projects with minimal needs, but for everything else this process has been fantastic.

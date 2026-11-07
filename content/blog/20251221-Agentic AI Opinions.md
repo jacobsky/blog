@@ -11,7 +11,7 @@ days experimenting and trying to fit it into my neovim development workflow.
 agents via the commandline and is compatible with all kinds of coding agents
 both hosted online and hosted locally.
 
-While I have historically not had great experiences with AI agents, but
+While I have historically not had great experiences with AI agents,
 I continue to hear about how important it is to have Agentic AI in your
 workflows so I figured I'd give it another shake. Maybe the previous ones
 that I used were just bad.
@@ -45,7 +45,7 @@ My _first_ attempt at using things I started directly in build mode and
 just gave it a simple task like "create unit tests for each module of the
 project, do not update any existing code, only create new files" and this
 went... exceptionally poorly. The LLM itself basically went around creating
-tests and altering changing files willy nilly to make things pass even going
+tests and altering changing files willy-nilly to make things pass even going
 so far as to try to duplicate the work of code generation tools like `sqlc`
 that I have been using instead of an ORM.
 
@@ -68,7 +68,7 @@ to completely audit. Now at least my project would start up and run after
 giving the agent a task.
 
 I will say that I was moderately impressed at how well it did build up
-scaffolding once I build up an example of what I wanted. I was also impressed
+scaffolding once I built up an example of what I wanted. I was also impressed
 when I was able to take my old project and just task the AI with converting
 the `log.Printf` calls to a proper `slog` call. While not all of the logic
 was readily apparent, I was able to understand it easily enough while code
@@ -140,7 +140,7 @@ I thought "Well, really we should only log them as an error when they are
 500 or above" for metrics purposes. The closest thing to knowledge was that
 I was able to reinforce what I had learned, but not really learning new things.
 
-Much of this concern for learning comes from first hand experience in a
+Much of this concern for learning comes from first-hand experience in a
 different domain, second language learning (specifically reading/writing). As
 I previously worked for an AI company that, not only allowed, but encouraged
 the heavy use of AI tools in our workflows, my skills in Japanese largely
@@ -169,7 +169,7 @@ by long strings of text (in Japanese). This is not just a second language thing
 given the popularity of AI summarization and automatic drafting tool use,
 etc. We as humans need a level of mental fortitude in order to look at a
 big messy glob of stuff and break it down into things that we can make sense of
-and AI reduces this by making through processes compete with "copy paste".
+and AI reduces this by making thought processes compete with "copy paste".
 
 Everything looks like this. When I was a child, the newspaper was an intimidating
 sea of text one could get lost in. Today, I know how to parse it into sections
@@ -189,7 +189,7 @@ and uninteresting (i.e. JWT authorization, writing specific test cases, etc).
 
 I plan to generally avoid it for doing more than that. I don't plan to use it
 for asking questions about the code base itself and really only plan to ask
-it when I would normally turn to google because the included documentation
+it when I would normally turn to Google because the included documentation
 isn't sufficient.
 
 Thank you `opencode` team for making an actually usable agent service.

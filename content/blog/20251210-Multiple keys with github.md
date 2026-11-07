@@ -5,11 +5,11 @@ tags = ["intro", "old"]
 +++
 
 This is more of a quick tutorial that I am writing for myself so that I do
-not forget how to use multiple SSH keys with github easily.
+not forget how to use multiple SSH keys with GitHub easily.
 
 ## Why Multiple Keys?
 
-When working with multiple github accounts, it is usually preferable to have
+When working with multiple GitHub accounts, it is usually preferable to have
 multiple SSH keys over using password authentication (also often disabled
 for security reasons).
 

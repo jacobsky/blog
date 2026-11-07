@@ -11,9 +11,9 @@ It may be something that the CEO of Cursor mentioned ["We build a browser with G
 
 Kind of bonkers that AI is _just so good_ isn't it? Let's take a [looksee at the source they provided](https://github.com/wilsonzlin/fastrender).
 
-Well, looking into it, it's not really impressing me. Aside from the dependencies appearing to be a _mess_ and stealing servo's homework (what with using their HTML parser) there's a lot of things that just don't make a lot of sense when you compare it to the existing options.
+Well, looking into it, it's not really impressing me. Aside from the dependencies appearing to be a _mess_ and stealing Servo's homework (what with using their HTML parser) there's a lot of things that just don't make a lot of sense when you compare it to the existing options.
 
-That and -- when I went to build it -- it wasn't working half the time ([I also couldn't get my mouse clicks to register on google homepage like this issue](https://github.com/wilsonzlin/fastrender/issues/105)). There's also an interesting report in the actions showing [1484 successful runs](https://github.com/wilsonzlin/fastrender/actions?query=is%3Asuccess) and [58,153 failures](https://github.com/wilsonzlin/fastrender/actions?query=is%3Afailure).
+That and -- when I went to build it -- it wasn't working half the time ([I also couldn't get my mouse clicks to register on Google homepage like this issue](https://github.com/wilsonzlin/fastrender/issues/105)). There's also an interesting report in the actions showing [1484 successful runs](https://github.com/wilsonzlin/fastrender/actions?query=is%3Asuccess) and [58,153 failures](https://github.com/wilsonzlin/fastrender/actions?query=is%3Afailure).
 
 Wait, what? Let me double check.
 
@@ -21,11 +21,11 @@ O_O;;
 
 That is indeed correct. Holy moly that's just not something that I would judge to be acceptable based on their announcement.
 
-In their defense, [this was an experiment in scaling agents](https://cursor.com/blog/scaling-agents), but I'm not very impressed and it looks like 3 million lines of AI slop. They have successfully proven that AI can write a lot of half baked code, and -- well -- I knew that already.
+In their defense, [this was an experiment in scaling agents](https://cursor.com/blog/scaling-agents), but I'm not very impressed and it looks like 3 million lines of AI slop. They have successfully proven that AI can write a lot of half-baked code, and -- well -- I knew that already.
 
 ## The Reliability Question
 
-One reason that I rarely use coding agents for more than auto complete tasks is that they are generally pretty bad at anything _meaningful_ and things are _rarely_ a one shot success. Most of the time it requires babysitting and getting the code to the point that I could write it (design decided, interfaces and scaffolding prepped, pseudo code written, etc) before the agent has a shot at saving me time. With articles continuing to tell me that I am being obsolete, I do feel the need to address the one elephant in the room that no one seems to be considering in the slightly.
+One reason that I rarely use coding agents for more than auto complete tasks is that they are generally pretty bad at anything _meaningful_ and things are _rarely_ a one shot success. Most of the time it requires babysitting and getting the code to the point that I could write it (design decided, interfaces and scaffolding prepped, pseudo code written, etc) before the agent has a shot at saving me time. With articles continuing to tell me that I am being obsolete, I do feel the need to address the one elephant in the room that no one seems to be considering in the slightest.
 
 **Reliability.**
 
@@ -50,7 +50,7 @@ Now, back to tech, this is not too dissimilar to most reliability metrics. The f
 
 This is actually pretty important because the difficulty in orchestrating this kind of reliability becomes orders of magnitude more complex and expensive.
 
-Even students and hobbyists can offer a 90% uptime guarantee. In a year at 90% you have 36.5 days of downtime allowed. You have an _entire month_ where you can be down for any reason be it maintenance, cloudflare/AWS/Azure(but why?)/GCP(lol) outage, bad push to production, etc. But as you push upwards, it gets increasingly harder. Getting to 99% reliability (still that mess I illustrated earlier) means dropping the entire downtime by a factor of 10 with each extra amount of reliability added.
+Even students and hobbyists can offer a 90% uptime guarantee. In a year at 90% you have 36.5 days of downtime allowed. You have an _entire month_ where you can be down for any reason be it maintenance, Cloudflare/AWS/Azure(but why?)/GCP(lol) outage, bad push to production, etc. But as you push upwards, it gets increasingly harder. Getting to 99% reliability (still that mess I illustrated earlier) means dropping the entire downtime by a factor of 10 with each extra amount of reliability added.
 
 ## The Aggravating 1%
 

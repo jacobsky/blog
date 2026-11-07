@@ -56,7 +56,7 @@ of the server-driven reactivity absolutely trivial such as this quick and
 dirty example of reading the signals and patching them.
 
 > **NOTE**: There's a bit of an unspoken order of operations that you must
-> read the signals _before_ opening an Server Sent Event, so some of the
+> read the signals _before_ opening a Server Sent Event, so some of the
 > error handling can be a smidge clunky around this specific aspect.
 
 **NOTE**: Datastar is **not** expecting that all the signals be defined in

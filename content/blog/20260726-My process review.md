@@ -9,7 +9,7 @@ After my last article, I've been putting my process into practice and feel like 
 
 ## Did it solve my problems?
 
-Just to review, my main problems with LLM workflows were can be summarized as:
+Just to review, my main problems with LLM workflows can be summarized as:
 
 - Code Reviews suck (doubly so when it's clanker based)
 - No matter how thoroughly I review the plan, it's hard to know what code is going to change.
@@ -50,13 +50,13 @@ It honestly, actually worked. I was kind of shocked because this isn't the first
 
 The process was a clear improvement at every level. Each turn was more productive as various aspects like creating guardrails in deciding on the datastructures; _then_ deciding on the actual implementation; _then_ finally doing it made the LLM hit its mark more frequently. But the bigger benefit was that it is a lot easier to visualize proposed changes by having the LLM comment inline. With `hunk` diff tool, it's trivial to watch things build up and quickly pop into the terminal to course correct.
 
-To be honest, the biggest issue that I'm solving here is the gap that is created between the PLAN.md and the actual code that is produced by the LLM. In particular, it's actually really difficult to know what the LLM is thinking of doing, and what it's actually going to end up going. It eliminates a lot of the pressure of code reviews to catch hallucinations as I feel like I am mostly working inside of the code directly. _Not_ trying to validate slop after the fact.
+To be honest, the biggest issue that I'm solving here is the gap that is created between the PLAN.md and the actual code that is produced by the LLM. In particular, it's actually really difficult to know what the LLM is thinking of doing, and what it's actually going to end up doing. It eliminates a lot of the pressure of code reviews to catch hallucinations as I feel like I am mostly working inside of the code directly. _Not_ trying to validate slop after the fact.
 
 I also found that one of the smaller benefits was the accuracy and token usage. I saw token usage decrease a bunch due to how Claude would spawn subagents to handle the TODOs in order. Which meant that each CLANKER-TODO in the code became its own microprompt from start to finish. After all, once you figure out the general shape and structure of the code, most of the code is rather self evident and just falls into place. Getting there is usually the hard part and takes a lot of turns.
 
 ## Rough Edges
 
-Git is just not really enough for a good process. Lot of time is spent squashing and just generally trying to manage the working tree and staging. In many ways, this is solved partially by using jujutsu (jj-vcs) which I would personally describe as "git, but better" and allows for much more flexible and easy merging.
+Git is just not really enough for a good process. A lot of time is spent squashing and just generally trying to manage the working tree and staging. In many ways, this is solved partially by using jujutsu (jj-vcs) which I would personally describe as "git, but better" and allows for much more flexible and easy merging.
 
 Future work: Creating a smart checkpointing plugin to help allow for intermediate state. Will probably try to aim this at allowing either jj or git as an option. The idea is to set a few exit criteria for each turn and create a new commit with certain file types.
 
