@@ -1,9 +1,8 @@
 +++
 title = "Project Management has a Problem"
-date = 2026-10-24
+date = 2026-11-08
 tags = ["project development", "software", "development"]
 
-draft = true
 [extra]
 mermaid = true
 +++
@@ -38,6 +37,20 @@ Project management needs to be the same way. While flexibility for implementatio
 
 ## There's good ideas
 
-Project anagemnet as a whole does serve some very important purposes. That being linking the information from one group (the tech folk) to the business folks, and allowing there to be taginble  that help a lotsuch that it allows for you to speed up the development process by reducing the need for direct alignment instead of
+Project managemnet as a whole does serve some very important purposes. There is an inherent need to establish a communication channels between people with drastically different responsibilities and view points.
 
-## Bad Execution
+Things like organizing projects into business goals, iteratively implementing tasks for quick feedback, and tracking progress are all good ideas, but the execution is generally flawed in a few ways.
+
+## Flawed Execution
+
+Naturally, the most people probably are aware of Goodhart's Law "Any Metrics that becomes a target ceases to be a good metric" and this still holds true for project management. Any kind of project that makes meeting certain criteria a part of performance evaluations is going to eventually devolve into everyone gaming the system. And this is true across organizations.
+
+But that is often over simplifying things. It's not strictly metrics being flawed, but also how tasks are communicated. Task complexity is often abstracted behind something that "fits" the ceremony for the given process. Things like Story points, are equally as arbitrary as "How long to finish" for all but the simplest of tasks. Which causes a severe disconnect between
+
+The disconnect only becomes more severe as you go further from the implementation. Much information about the actual struggles and results become about measurable deliverable features, functionality or bugfixes to the software this often fails to convey other valuable points like "exploration", "speccing", "establishing negative space in your spec" (determinine the 1000 ways to not make a lightbulb). Especially when you factor in how there is effectively a language barrier between Architypes and roles, the gaps of authority become apparent.
+
+This leads to the final bit of flawed execution that I've seen. Authority. In most project management frameworks, the heirarchy is very specifically top to bottom in these frameworks and which leads to further disconnect as time to completion for tasks becomes more obscured at each level. An individual contributor doing it may be able to explain exactly what the problem is, but /if an IC has to explain directly/ the system isn't working. (Not cause and effect, like, the scheduling stuff).
+
+Further emphasizing this is a bunch of needless ceremony that becomes more complicated than it needs to be. In some cases, the tooling used for the project management adds just as much of a burden as actually developing and working on the tasks. I have yet to find a tool that doesn't create (or lend itself to creating) more fiction.
+
+And yeah. I dunno, I'm still exploring in my own thoughts how I might address this in my personal projects. So... to the one random internet stranger, if you are reading this there will be a follow-up at some point.
